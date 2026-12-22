@@ -1,6 +1,6 @@
 # ROADMAP: Airlock
 
-Last updated: 2026-12-22T01:00Z (tasks 9.142 to 9.145: #143, #145, #146, #147)
+Last updated: 2026-12-22T02:00Z (tasks 9.146 to 9.149: #139 to #142; renumber #143-#147 rows)
 
 Roadmap version: 1
 
@@ -43,7 +43,7 @@ The repository is 100% ready when every task in Phases 0 to 8 is done and every 
 | 6 | Stellar detectors | 0 | 5 | 0% |
 | 7 | Hardening and edge cases | 4 | 13 | 31% |
 | 8 | Release v0.2.0 and community | 2 | 6 | 33% |
-| 9 (backlog) | Backlog | 131 | 144 | 91% |
+| 9 (backlog) | Backlog | 135 | 148 | 91% |
 | **Phases 0 to 8** | **Readiness total** | **46** | **95** | **48%** |
 | Gates | G1 to G10 | 0 | 10 | 0% |
 <!-- PROGRESS:END -->
@@ -422,8 +422,12 @@ families.
 - [x] **9.142** Document the step-summary evidence budget, the truncation marker and the rule that the marker counts inside the budget, in `docs/report-summary-budget.md` (#143).
 - [x] **9.143** Document every JSON report field, with `occurrence`, `roles`, `suppressed_by` and the nullable fields, in `docs/report-json.md` (#145).
 - [x] **9.144** Document the SARIF output contract, the external 2.1.0 schema and the Airlock-specific choices, in `docs/report-sarif-contract.md` (#146).
-- [x] **9.140** Document the GitHub event to trust-mode mapping and the `--event`/`--mode` resolution, in `docs/cli-events.md` (#147).
+- [x] **9.145** Document the GitHub event to trust-mode mapping and the `--event`/`--mode` resolution, in `docs/cli-events.md` (#147).
 
+- [x] **9.146** Document the four report formats in `docs/report-formats.md`: who reads each, what each leaves out, which outputs hold suppressed findings, and a README link and row for it (#139).
+- [x] **9.147** Document every field of the console summary line, in print order, in `docs/report-console.md`, with the seven-character base prefix, what `none` means and how the printed exit code relates to the process status, using a line from a real run (#140).
+- [x] **9.148** State in `docs/report-sarif.md` that `--format sarif` excludes suppressed findings and `--format json` includes them with `suppressed_by`, and where a reviewer reads the reasons instead (#141).
+- [x] **9.149** Document the per-severity annotation caps, the withheld note and which outputs still hold every finding in `docs/report-github.md` (#142).
 
 ## 6. Dependency map (critical path)
 
@@ -468,6 +472,7 @@ Newest first. One row per merged change.
 
 | Date (UTC) | Change | Tasks |
 |---|---|---|
+| 2026-12-22 02:00 | Close #139, #140, #141 and #142: document the four report formats, the console summary line fields, SARIF's exclusion of suppressed findings and the per-severity annotation caps. | 9.146, 9.147, 9.148, 9.149 |
 | 2026-12-22 01:00 | Close #143, #145, #146 and #147: document the step-summary evidence budget and marker, the JSON report fields, the SARIF output contract and the CLI event-to-mode mapping, in four new pages under `docs/`. | 9.142, 9.143, 9.144, 9.145 |
 | 2026-12-21 21:30 | Close #148, #158, #159 and #160: document the suppressed findings section in `docs/report-summary-suppressed.md`, and add focused boundary tests for `fail`, `_text` and `load_rules` in `scripts/build_site.py`. | 9.138, 9.139, 9.140, 9.141 |
 
