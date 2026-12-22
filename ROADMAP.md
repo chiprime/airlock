@@ -1,6 +1,6 @@
 # ROADMAP: Airlock
 
-Last updated: 2026-12-22T02:00Z (tasks 9.146 to 9.149: #139 to #142; renumber #143-#147 rows)
+Last updated: 2026-12-22T19:07Z (tasks 9.150 to 9.153: #167, #168, #227, #228)
 
 Roadmap version: 1
 
@@ -43,7 +43,7 @@ The repository is 100% ready when every task in Phases 0 to 8 is done and every 
 | 6 | Stellar detectors | 0 | 5 | 0% |
 | 7 | Hardening and edge cases | 4 | 13 | 31% |
 | 8 | Release v0.2.0 and community | 2 | 6 | 33% |
-| 9 (backlog) | Backlog | 135 | 148 | 91% |
+| 9 (backlog) | Backlog | 139 | 152 | 91% |
 | **Phases 0 to 8** | **Readiness total** | **46** | **95** | **48%** |
 | Gates | G1 to G10 | 0 | 10 | 0% |
 <!-- PROGRESS:END -->
@@ -428,6 +428,10 @@ families.
 - [x] **9.147** Document every field of the console summary line, in print order, in `docs/report-console.md`, with the seven-character base prefix, what `none` means and how the printed exit code relates to the process status, using a line from a real run (#140).
 - [x] **9.148** State in `docs/report-sarif.md` that `--format sarif` excludes suppressed findings and `--format json` includes them with `suppressed_by`, and where a reviewer reads the reasons instead (#141).
 - [x] **9.149** Document the per-severity annotation caps, the withheld note and which outputs still hold every finding in `docs/report-github.md` (#142).
+- [x] **9.150** Pin `_replace` boundary behaviour in `tests/unit/test_build_site_replace_boundary.py`: adjacent markers with an empty body, a representative block swap that keeps the surrounding text, and the refusal of anything but exactly one start and one end (#167).
+- [x] **9.151** Pin `build` boundary behaviour in `tests/unit/test_build_site_build_boundary.py`: the three outputs and the rule count for a copied tree, no writes, determinism, agreement with the committed site, and a missing page or rule directory exits 2 (#168).
+- [x] **9.152** Pin `build_parser` boundary behaviour in `tests/unit/test_cli_build_parser_boundary.py`: the `scan` defaults, every mode and format accepted, input the parser cannot place exits 2, the `manifest` verbs and `--version` (#227).
+- [x] **9.153** Pin `_mode_for` boundary behaviour in `tests/unit/test_cli_mode_for_boundary.py`: neither flag resolves to full, every event maps to its mode, a conflicting `--mode` or an unknown event raises `UsageError` with the exact message (#228).
 
 ## 6. Dependency map (critical path)
 
